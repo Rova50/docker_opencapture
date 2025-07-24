@@ -1,0 +1,38 @@
+version: '3.9'
+
+services:
+  opencapture:
+    # build:
+    #   context: .
+    image: opencapture-opencapture:latest
+    container_name: opencapture
+    ports:
+      - "443:443"
+      - "5432:5432"
+      - "5678:5678"
+      - "8888:8888"
+
+    volumes:
+      - c:/xampp/htdocs/opencapture:/var/www/html/opencapture
+      - c:/xampp/htdocs/opencapture/docs/docservers:/var/docservers/opencapture/edissyum
+      - c:/xampp/htdocs/opencapture/docs/share:/var/share
+      - ./apache/opencapture.conf:/etc/apache2/sites-available/opencapture.conf
+      - ./apache/cert.pem:/etc/cert.pem
+      - ./apache/key.pem:/etc/key.pem
+      - ./postgres/pg_hba.conf:/etc/postgresql/15/main/pg_hba.conf
+      - ./postgres/postgresql.conf:/etc/postgresql/15/main/postgresql.conf
+      - ./supervisor/supervisord.conf:/etc/supervisor/supervisord.conf
+      - ./supervisor/conf.d/:/etc/supervisor/conf.d/
+      - opencapture_postgres_data:/var/lib/postgresql/15/main
+    
+    networks:
+      custom_network:
+      
+networks:
+  custom_network:
+    external: true
+    
+volumes:
+  opencapture_postgres_data:
+    name: opencapture_postgres_data
+    external: true

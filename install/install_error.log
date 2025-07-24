@@ -1,0 +1,51 @@
+E: Unable to locate package autopostgresqlbackup
+/home/root/python-venv/opencapture/bin/python3: No module named pip
+/home/root/python-venv/opencapture/bin/python3: No module named pip
+/home/root/python-venv/opencapture/bin/python3: No module named pip
+/home/root/python-venv/opencapture/bin/python3: No module named pip
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'nltk'
+E: Unable to locate package autopostgresqlbackup
+/usr/share/python-wheels/urllib3-1.26.5-py2.py3-none-any.whl/urllib3/connectionpool.py:1015: InsecureRequestWarning: Unverified HTTPS request is being made to host 'pypi.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#ssl-warnings
+/usr/share/python-wheels/urllib3-1.26.5-py2.py3-none-any.whl/urllib3/connectionpool.py:1015: InsecureRequestWarning: Unverified HTTPS request is being made to host 'files.pythonhosted.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#ssl-warnings
+[nltk_data] Downloading package punkt to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Unzipping tokenizers/punkt.zip.
+[nltk_data] Downloading package stopwords to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Unzipping corpora/stopwords.zip.
+[nltk_data] Downloading package punkt_tab to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Unzipping tokenizers/punkt_tab.zip.
+E: Unable to locate package autopostgresqlbackup
+[nltk_data] Downloading package punkt to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package punkt is already up-to-date!
+[nltk_data] Downloading package stopwords to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package stopwords is already up-to-date!
+[nltk_data] Downloading package punkt_tab to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package punkt_tab is already up-to-date!
+ERROR:  role "opencapture" already exists
+E: Unable to locate package autopostgresqlbackup
+[nltk_data] Downloading package punkt to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package punkt is already up-to-date!
+[nltk_data] Downloading package stopwords to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package stopwords is already up-to-date!
+[nltk_data] Downloading package punkt_tab to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package punkt_tab is already up-to-date!
+E: Unable to locate package autopostgresqlbackup
+[nltk_data] Downloading package punkt to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package punkt is already up-to-date!
+[nltk_data] Downloading package stopwords to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package stopwords is already up-to-date!
+[nltk_data] Downloading package punkt_tab to /home/root/python-
+[nltk_data]     venv/opencapture/share/nltk_data/...
+[nltk_data]   Package punkt_tab is already up-to-date!
