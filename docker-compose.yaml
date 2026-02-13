@@ -7,10 +7,9 @@ services:
     image: opencapture-opencapture:latest
     container_name: opencapture
     ports:
-      - "443:443"
+      - "8443:443"
       - "5432:5432"
       - "5678:5678"
-      - "8888:8888"
 
     volumes:
       - c:/xampp/htdocs/opencapture:/var/www/html/opencapture
@@ -24,6 +23,14 @@ services:
       - ./supervisor/supervisord.conf:/etc/supervisor/supervisord.conf
       - ./supervisor/conf.d/:/etc/supervisor/conf.d/
       - opencapture_postgres_data:/var/lib/postgresql/15/main
+
+    # labels:
+    #   - "traefik.enable=true"
+    #   - "traefik.http.routers.opencapture.rule=Host(`opencapture.visiocompte.localhost`)"
+    #   - "traefik.http.routers.opencapture.entrypoints=websecure"
+    #   - "traefik.http.routers.opencapture.tls=true"
+    #   - "traefik.http.routers.opencapture.tls.certresolver=devcert"
+    #   - "traefik.http.services.opencapture.loadbalancer.server.port=80"
     
     networks:
       custom_network:
