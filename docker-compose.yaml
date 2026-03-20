@@ -2,9 +2,9 @@ version: '3.9'
 
 services:
   opencapture:
-    # build:
-    #   context: .
-    image: opencapture-opencapture:latest
+    build:
+      context: .
+    # image: opencapture-opencapture:latest
     container_name: opencapture
     ports:
       - "8443:443"
@@ -41,5 +41,3 @@ networks:
     
 volumes:
   opencapture_postgres_data:
-    name: opencapture_postgres_data
-    external: true
